@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "SmartPermiso",
+    "slug": "smartpermiso",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "smartpermiso",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.smartpermiso.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#2563eb"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.smartpermiso.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png",
+      "name": "SmartPermiso · Permiso B",
+      "shortName": "SmartPermiso",
+      "lang": "es",
+      "themeColor": "#2563eb",
+      "backgroundColor": "#eff6ff",
+      "display": "standalone",
+      "orientation": "portrait",
+      "description": "Aprueba el Permiso B sin estrés. Aprende, practica y domina la teoría DGT."
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#2563eb"
+        }
+      ],
+      "expo-secure-store",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
